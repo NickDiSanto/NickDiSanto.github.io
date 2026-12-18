@@ -10,7 +10,7 @@ source "https://rubygems.org"
 # Happy Jekylling!
 
 gem "github-pages", group: :jekyll_plugins
-gem "tzinfo-data", platforms: [:windows]
+gem "tzinfo-data", platforms: [:x64_mingw]
 gem "fiddle", platforms: [:windows] if Gem::Version.new(RUBY_VERSION) >= Gem::Version.new("3.4")
 
 # If you want to use Jekyll native, uncomment the line below.

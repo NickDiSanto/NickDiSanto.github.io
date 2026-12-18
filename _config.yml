@@ -13,6 +13,7 @@ name                     : &name "Nick DiSanto"
 description              : >
   CS PhD Student at Vanderbilt University
 url                      : https://nickdisanto.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+port                     : 4002
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "NickDiSanto/NickDiSanto.github.io"
 theme                    : # use the repository's bundled Academic Pages theme
@@ -83,7 +84,8 @@ analytics:
 # Site Author
 author:
   name             : "Nick DiSanto"
-  avatar           : "profile_pic_cropped.JPG"
+  avatar           : "IMG_3255.jpeg"
+  avatar_crop      : true
   bio              : >
     <strong>CS PhD at Vanderbilt University</strong><br>
     Computer Vision &amp; ML
