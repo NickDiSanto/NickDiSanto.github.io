@@ -11,7 +11,7 @@ redirect_from:
 
 I am a Computer Science PhD student at [Vanderbilt University](https://www.vanderbilt.edu){:target="_blank" rel="noopener"}, advised by Dr. Ipek Oguz in the Medical Image Computing Lab (MedICL). My research is also affiliated with the [Vanderbilt Institute for Surgery and Engineering (VISE)](https://www.vanderbilt.edu/vise/){:target="_blank" rel="noopener"}. I earned my M.S. in Computer Science from Vanderbilt in December 2026 and previously graduated *summa cum laude* with a B.S. in Computer Science from California Baptist University.
 
-Before beginning my PhD, I was a Software Engineer at [GE Vernova](https://www.gevernova.com/software/products/gridos/power-grid-disruption){:target="_blank" rel="noopener"}, where I led an end-to-end machine learning initiative for wildfire risk forecasting and co-led a company-wide initiative evaluating and safely integrating AI coding tools into engineering workflows across Electrification Software.
+Before my PhD, I was a Software Engineer at [GE Vernova](https://www.gevernova.com/software/products/gridos/power-grid-disruption){:target="_blank" rel="noopener"}, where I led a machine learning project for wildfire risk forecasting and co-led the evaluation and adoption of AI coding tools across Electrification Software.
 
 For more information, [check out my CV](/assets/pdfs/NickDiSanto_CV_2026.pdf){:target="_blank" rel="noopener"}.
 
