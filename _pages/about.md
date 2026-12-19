@@ -9,7 +9,7 @@ redirect_from:
 ---
 ## About Me
 
-I am a Computer Science PhD student at [Vanderbilt University](https://www.vanderbilt.edu){:target="_blank" rel="noopener"}, advised by Dr. Ipek Oguz in the Medical Image Computing Lab (MedICL). My research is also affiliated with the [Vanderbilt Institute for Surgery and Engineering (VISE)](https://www.vanderbilt.edu/vise/){:target="_blank" rel="noopener"}. I previously graduated *summa cum laude* with a B.S. in Computer Science from California Baptist University.
+I am a Computer Science PhD student at [Vanderbilt University](https://www.vanderbilt.edu){:target="_blank" rel="noopener"}, advised by Dr. Ipek Oguz in the Medical Image Computing Lab (MedICL). My research is also affiliated with the [Vanderbilt Institute for Surgery and Engineering (VISE)](https://www.vanderbilt.edu/vise/){:target="_blank" rel="noopener"}. I earned my M.S. in Computer Science from Vanderbilt in December 2026 and previously graduated *summa cum laude* with a B.S. in Computer Science from California Baptist University.
 
 Before beginning my PhD, I was a Software Engineer at [GE Vernova](https://www.gevernova.com/software/products/gridos/power-grid-disruption){:target="_blank" rel="noopener"}, where I led an end-to-end machine learning initiative for wildfire risk forecasting and co-led a company-wide initiative evaluating and safely integrating AI coding tools into engineering workflows across Electrification Software.
 
@@ -38,6 +38,7 @@ If you're interested in my research or would like to collaborate, please [reach 
 
 ### 2026
 
+- **December** — I earned my M.S. in Computer Science from Vanderbilt!
 - **October** — *Reorienting 2D Inpainting for Robust Volumetric OCTA Restoration* was accepted to SPIE Medical Imaging 2027 as an **Oral** presentation. One additional co-authored paper was also accepted.
 - **July** — I presented [*VFMStitch: A Vision-Foundation-Model Empowered Framework for 3D Ultrasound Stitching via Geometric–Semantic Feature Fusion*](https://openreview.net/pdf?id=nILVbV4aAZ){:target="_blank" rel="noopener"} at MIDL 2026 in Taiwan.
 - **February** — [*VAMOS-OCTA*](https://arxiv.org/abs/2602.00995){:target="_blank" rel="noopener"} received the **Best Student Paper Award (Image Processing)** at SPIE Medical Imaging 2026 in Vancouver!
